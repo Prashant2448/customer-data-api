@@ -1,1 +1,54 @@
 
+
+[
+    {
+        "customer_id": 101,
+        "customer_name": "Rahul Sharma",
+        "email": "rahul@example.com",
+        "city": "Pune",
+        "state": "Maharashtra",
+        "country": "India",
+        "registration_date": "2026-01-10",
+        "status": "Active"
+    },
+    {
+        "customer_id": 102,
+        "customer_name": "Amit Patil",
+        "email": "amit@example.com",
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "country": "India",
+        "registration_date": "2026-02-15",
+        "status": "Active"
+    },
+    {
+        "customer_id": 103,
+        "customer_name": "Sneha Jadhav",
+        "email": "sneha@example.com",
+        "city": "Nashik",
+        "state": "Maharashtra",
+        "country": "India",
+        "registration_date": "2026-03-20",
+        "status": "Inactive"
+    },
+    {
+        "customer_id": 104,
+        "customer_name": "Priya Desai",
+        "email": "priya@example.com",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "country": "India",
+        "registration_date": "2026-04-12",
+        "status": "Active"
+    },
+    {
+        "customer_id": 105,
+        "customer_name": "Rohan Pawar",
+        "email": "rohan@example.com",
+        "city": "Hyderabad",
+        "state": "Telangana",
+        "country": "India",
+        "registration_date": "2026-05-18",
+        "status": "Active"
+    }
+]
